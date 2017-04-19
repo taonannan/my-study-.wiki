@@ -1,5 +1,4 @@
-原文  http://segmentfault.com/a/1190000004346467
-主题 JavaScript
+原文  http://www.tuicool.com/articles/ju26riE
 这个方法了不起啊。。vue.js和avalon.js 都是通过它实现双向绑定的。。而且Object.observe也被草案发起人撤回了。。所以defineProperty更有必要了解一下了几行代码看他怎么用
 
     var a= {}
